@@ -1,0 +1,1 @@
+© 2025 Guarda Serralheria – Todos os direitos reservados
