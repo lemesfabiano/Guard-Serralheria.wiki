@@ -75,9 +75,7 @@
     <a href="https://wa.me/5500000000000" target="_blank">Falar no WhatsApp</a>
   </section>
 
-  <footer>
-    <p>© 2025 Guard Serralheria – Todos os direitos reservados</p>
-  </footer>
+ 
 
 </body>
 </html>
